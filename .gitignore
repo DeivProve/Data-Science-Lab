@@ -20,5 +20,4 @@ Thumbs.db
 
 # Data / outputs (often huge — decide per project)
 data/
-*.csv
 *.parquet
